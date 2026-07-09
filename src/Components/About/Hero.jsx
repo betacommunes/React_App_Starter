@@ -1,9 +1,12 @@
 import React from 'react'
+import PropTypes from 'prop-types'
 
-function Hero() {
+const Hero = props => {
   return (
-    <div>About Hero</div>
+    <div>Hero</div>
   )
 }
+
+Hero.propTypes = {}
 
 export default Hero

@@ -3,7 +3,7 @@ import Hero from '../../Components/About/Hero'
 function About() {
   return (
     <div>
-        <Hero />
+        <h1>about page</h1>
     </div>
   )
 }
